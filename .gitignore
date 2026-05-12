@@ -1,0 +1,15 @@
+# Cloned ISA manual (downloaded at runtime by git clone)
+isa-manual-cache/
+
+# Node modules (not used, zero deps, but just in case)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+.idea/
+.vscode/
